@@ -1,0 +1,1 @@
+print("Hello AI Edge Computing!")
